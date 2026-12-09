@@ -1,0 +1,79 @@
+# ==========================================================
+#  Unreal Engine 5.7 — .gitignore (projet AGLS)
+# ==========================================================
+
+# ---------- Dossiers générés par le moteur ----------
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+/.vs/
+/.idea/
+/.vscode/
+
+# Build : on garde uniquement les icônes / ressources de packaging
+/Build/*
+!/Build/*/
+/Build/*/**
+!/Build/**/*.ico
+!/Build/**/*.png
+!/Build/**/Resources/**
+
+# ---------- Assets ----------
+# Dépôt « code + config » uniquement : les assets ne sont pas versionnés
+/Content/
+
+# ---------- Plugins ----------
+# Plugins payants (AGLS / JakubW) : jamais publiés dans le dépôt public.
+# Chaque développeur doit les installer depuis son propre achat.
+/Plugins/
+
+# ---------- Fichiers de solution / IDE ----------
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcodeproj
+*.xcworkspace
+*.code-workspace
+.vsconfig
+
+# ---------- Fichiers de compilation ----------
+*.obj
+*.o
+*.pch
+*.ilk
+*.exp
+*.lib
+*.a
+*.tlog
+*.ipdb
+*.iobj
+*.modules.tmp
+
+# Exception : les bibliothèques tierces précompilées doivent rester versionnées
+!/Source/ThirdParty/**
+
+# ---------- Packaging / cooking ----------
+*.pak
+*.ucas
+*.utoc
+/Packaged/
+/Releases/
+
+# ---------- Fichiers temporaires / système ----------
+*.tmp
+*.log
+*.bak
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Claude Code ----------
+.claude/settings.local.json
