@@ -3,6 +3,13 @@
 	"EngineAssociation": "5.8",
 	"Category": "Samples",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "AGLS",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
