@@ -1,5 +1,9 @@
 # Unreal Engine Workflow Tools
 
+![Adventure Game Locomotion System (AGLS)](Docs/agls-banner.webp)
+
+*Built on top of the Adventure Game Locomotion System (AGLS) by JakubW. Image © its author.*
+
 A personal portfolio project, built in my free time alongside my university studies.
 
 ## About
