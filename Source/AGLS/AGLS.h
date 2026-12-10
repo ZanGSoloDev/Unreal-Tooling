@@ -1,3 +1,5 @@
+// Copyright Tristan Letourneau. All Rights Reserved.
+
 #pragma once
 
 #include "CoreMinimal.h"

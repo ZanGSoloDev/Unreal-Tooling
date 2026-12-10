@@ -1,3 +1,5 @@
+// Copyright Tristan Letourneau. All Rights Reserved.
+
 using UnrealBuildTool;
 
 public class AGLSTarget : TargetRules
